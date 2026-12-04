@@ -48,7 +48,12 @@
     { "nome": "Raging Bolt / Kommo-o", "icones": ["raging-bolt", "kommo-o"], "palavras": ["raging", "bolt", "kommo"] },
     { "nome": "Mega Malamar", "icones": ["malamar-mega"], "palavras": ["malamar"] },
     { "nome": "Arboliva", "icones": ["arboliva"], "palavras": ["arboliva", "Arboliva", "ArbolivaEx"] },
-    { "nome": "Mega Rayquaza", "icones": ["rayquaza-mega"], "palavras": ["rayquaza"], "aliases": ["mega ray", "ray"] }
+    { "nome": "Mega Rayquaza", "icones": ["rayquaza-mega"], "palavras": ["rayquaza"], "aliases": ["mega ray", "ray"] },
+    { "nome": "Toucannon", "icones": ["toucannon"], "palavras": ["toucannon"], "aliases": ["tucano", "psdb"] },
+    { "nome": "Slopbox", "icones": ["kangaskhan-mega","clefairy"], "palavras": ["toucannon"], "aliases": ["tucano", "psdb"] },
+    { "nome": "Kanga / Bouffalant", "icones": ["kangaskhan-mega","bouffalant"], "palavras": ["Kanga"], "aliases": ["kangatank", "kanga","Mega Kangaskhan Bouffalant" ] },
+    { "nome": "Ursaluna", "icones": ["ursaluna"], "palavras": ["ursaluna"] }
+
   
   ]
 }
