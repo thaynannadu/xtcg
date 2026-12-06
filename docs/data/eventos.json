@@ -490,5 +490,36 @@
       { "nome": "Bianca Muriel", "v": 1, "d": 3, "e": 0, "ow": 45.83 },
       { "nome": "Gabriel Kawamura", "v": 1, "d": 3, "e": 0, "ow": 45.83 }
     ]
+  },
+  {
+    "data": "2026-12-10",
+    "nome": "PokéNatal",
+    "tipo": "especial",
+    "jogadores": [
+      { "nome": "Fernando Heleno", "v": 5, "d": 0, "e": 0, "ow": 56.00 },
+      { "nome": "Nickson Flores", "v": 4, "d": 0, "e": 1, "ow": 60.00 },
+      { "nome": "Renato Shippuden", "v": 4, "d": 1, "e": 0, "ow": 62.00 },
+      { "nome": "Matheus Mendes", "v": 4, "d": 1, "e": 0, "ow": 42.00 },
+      { "nome": "Antônio Lucas", "v": 3, "d": 1, "e": 1, "ow": 60.00 },
+      { "nome": "Rodrigo Mendes", "v": 3, "d": 2, "e": 0, "ow": 70.00 },
+      { "nome": "Victor Juliano", "v": 3, "d": 2, "e": 0, "ow": 60.00 },
+      { "nome": "Thaynan Nadu", "v": 3, "d": 2, "e": 0, "ow": 58.00 },
+      { "nome": "Luiz Gustavo Moreira", "v": 3, "d": 2, "e": 0, "ow": 49.00 },
+      { "nome": "Paulo M", "v": 3, "d": 2, "e": 0, "ow": 43.00 },
+      { "nome": "Luís Soares", "v": 2, "d": 2, "e": 1, "ow": 56.00 },
+      { "nome": "Thiago Oliveira", "v": 2, "d": 2, "e": 1, "ow": 45.00 },
+      { "nome": "Maria Luísa", "v": 2, "d": 3, "e": 0, "ow": 65.00 },
+      { "nome": "Alexander Andrade", "v": 2, "d": 3, "e": 0, "ow": 61.00 },
+      { "nome": "Rafael Ataide", "v": 1, "d": 1, "e": 3, "ow": 48.00 },
+      { "nome": "Bianca Muriel", "v": 2, "d": 3, "e": 0, "ow": 46.00 },
+      { "nome": "João Emanuel", "v": 2, "d": 3, "e": 0, "ow": 46.00 },
+      { "nome": "Italo Melucio", "v": 2, "d": 3, "e": 0, "ow": 36.00 },
+      { "nome": "Bela Lacerda", "v": 1, "d": 3, "e": 1, "ow": 52.00 },
+      { "nome": "Gabriel Kawamura", "v": 1, "d": 3, "e": 1, "ow": 49.00 },
+      { "nome": "Davi Nogueira", "v": 1, "d": 4, "e": 0, "ow": 45.00 },
+      { "nome": "Henrique", "v": 1, "d": 4, "e": 0, "ow": 43.00 },
+      { "nome": "Igor M", "v": 1, "d": 4, "e": 0, "ow": 31.00 },
+      { "nome": "Victor", "v": 0, "d": 4, "e": 1, "ow": 47.00 }
+    ]
   }
 ]
