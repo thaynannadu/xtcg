@@ -50,12 +50,15 @@
     { "nome": "Arboliva", "icones": ["arboliva"], "palavras": ["arboliva", "Arboliva", "ArbolivaEx"] },
     { "nome": "Mega Rayquaza", "icones": ["rayquaza-mega"], "palavras": ["rayquaza"], "aliases": ["mega ray", "ray"] },
     { "nome": "Toucannon", "icones": ["toucannon"], "palavras": ["toucannon"], "aliases": ["tucano", "psdb"] },
-    { "nome": "Slopbox", "icones": ["kangaskhan-mega","clefairy"], "palavras": ["toucannon"], "aliases": ["tucano", "psdb"] },
+    { "nome": "Slopbox", "icones": ["kangaskhan-mega","ogerpon"], "palavras": ["toucannon"], "aliases": ["tucano", "psdb"] },
     { "nome": "Electrick Box", "icones": ["manectric-mega","eelektrik"], "palavras": ["Manectric"], "aliases": ["megamaneco", "maneco", "manectrick"] },
     { "nome": "Diancie Box", "icones": ["diancie-mega","clefairy"], "palavras": ["Diancie"], "aliases": ["diancie-box", "diancie"] },
     { "nome": "Mega Golurk", "icones": ["golurk"], "palavras": ["golurk"], "aliases": ["mega-golurk"] },
     { "nome": "Kanga / Bouffalant", "icones": ["kangaskhan-mega","bouffalant"], "palavras": ["Kanga"], "aliases": ["kangatank", "kanga","Mega Kangaskhan Bouffalant" ] },
-    { "nome": "Ursaluna", "icones": ["ursaluna"], "palavras": ["ursaluna"] }
+    { "nome": "Mega Golisopod", "icones": ["golisopod-mega"], "palavras": ["golisopod"] },
+    { "nome": "Ursaluna", "icones": ["ursaluna"], "palavras": ["ursaluna"] },
+    { "nome": "Okidogi", "icones": ["okidogi"], "palavras": ["okidogi"] },
+    { "nome": "Cinccino", "icones": ["cinccino"], "palavras": ["cinccino"] }
 
   
   ]
