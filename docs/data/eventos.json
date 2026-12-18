@@ -544,5 +544,25 @@
       { "nome": "Miguel Correa", "v": 0, "d": 3, "e": 0, "ow": 44.44 },
       { "nome": "Mario Almeida", "v": 0, "d": 3, "e": 0, "ow": 44.44 }
     ]
+  },
+  {
+    "data": "2026-12-17",
+    "nome": "Torneio semanal 17.12.26",
+    "jogadores": [
+      { "nome": "Luiz Gustavo Moreira", "v": 4, "d": 0, "e": 0, "ow": 43.75 },
+      { "nome": "Thaynan Nadu", "v": 3, "d": 1, "e": 0, "ow": 68.75 },
+      { "nome": "Nickson Flores", "v": 3, "d": 1, "e": 0, "ow": 50.00 },
+      { "nome": "Renato Shippuden", "v": 3, "d": 1, "e": 0, "ow": 43.75 },
+      { "nome": "Rafael Ataide", "v": 2, "d": 2, "e": 0, "ow": 56.25 },
+      { "nome": "Italo Melucio", "v": 2, "d": 2, "e": 0, "ow": 56.25 },
+      { "nome": "Lara Rabelo", "v": 2, "d": 2, "e": 0, "ow": 56.25 },
+      { "nome": "João Emanuel M", "v": 2, "d": 2, "e": 0, "ow": 50.00 },
+      { "nome": "Mateus Junior M", "v": 2, "d": 2, "e": 0, "ow": 43.75 },
+      { "nome": "Luís Soares", "v": 2, "d": 2, "e": 0, "ow": 31.25 },
+      { "nome": "Victor Juliano", "v": 1, "d": 3, "e": 0, "ow": 62.50 },
+      { "nome": "Gabriel Kawamura", "v": 1, "d": 3, "e": 0, "ow": 56.25 },
+      { "nome": "Dante Texeira", "v": 1, "d": 3, "e": 0, "ow": 50.00 },
+      { "nome": "Emanuel Campos", "v": 0, "d": 4, "e": 0, "ow": 56.25 }
+    ]
   }
 ]
