@@ -564,5 +564,25 @@
       { "nome": "Dante Texeira", "v": 1, "d": 3, "e": 0, "ow": 50.00 },
       { "nome": "Emanuel Campos", "v": 0, "d": 4, "e": 0, "ow": 56.25 }
     ]
+  },
+  {
+    "data": "2026-12-19",
+    "nome": "Semanal no fds",
+    "tipo": "especial",
+    "jogadores": [
+      { "nome": "Matheus Mendes", "v": 4, "d": 0, "e": 0, "ow": 46.88 },
+      { "nome": "Renato Shippuden", "v": 3, "d": 1, "e": 0, "ow": 40.62 },
+      { "nome": "Victor Juliano", "v": 2, "d": 0, "e": 2, "ow": 39.58 },
+      { "nome": "Thaynan Nadu", "v": 2, "d": 1, "e": 1, "ow": 79.17 },
+      { "nome": "Luiz Gustavo Moreira", "v": 2, "d": 1, "e": 1, "ow": 64.58 },
+      { "nome": "Victor Silva", "v": 2, "d": 1, "e": 1, "ow": 37.50 },
+      { "nome": "Rafael Ataide", "v": 2, "d": 2, "e": 0, "ow": 71.88 },
+      { "nome": "Bianca Muriel", "v": 2, "d": 2, "e": 0, "ow": 54.17 },
+      { "nome": "João Emanuel M", "v": 2, "d": 2, "e": 0, "ow": 43.75 },
+      { "nome": "Luís Soares", "v": 1, "d": 2, "e": 1, "ow": 56.25 },
+      { "nome": "kayo Durães", "v": 1, "d": 3, "e": 0, "ow": 65.28 },
+      { "nome": "Maria Luísa", "v": 1, "d": 3, "e": 0, "ow": 53.12 },
+      { "nome": "Mateus Junior M", "v": 1, "d": 3, "e": 0, "ow": 45.83 }
+    ]
   }
 ]
