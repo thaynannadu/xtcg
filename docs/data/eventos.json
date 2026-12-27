@@ -606,5 +606,24 @@
       { "nome": "Rodrigo Mendes", "v": 1, "d": 3, "e": 0, "ow": 43.75 },
       { "nome": "João Emanuel M", "v": 0, "d": 4, "e": 0, "ow": 37.50 }
     ]
+  },
+  {
+    "data": "2026-12-26",
+    "nome": "Semanal no FDS",
+    "tipo": "especial",
+    "jogadores": [
+      { "nome": "Matheus Mendes", "v": 3, "d": 0, "e": 1, "ow": 65.62 },
+      { "nome": "Victor Silva", "v": 3, "d": 0, "e": 1, "ow": 46.88 },
+      { "nome": "Bianca Muriel", "v": 3, "d": 1, "e": 0, "ow": 59.38 },
+      { "nome": "Antônio Lucas", "v": 2, "d": 2, "e": 0, "ow": 68.75 },
+      { "nome": "Fernando Heleno", "v": 2, "d": 2, "e": 0, "ow": 65.62 },
+      { "nome": "Renato Shippuden", "v": 2, "d": 2, "e": 0, "ow": 50.00 },
+      { "nome": "Joao Lucas", "v": 2, "d": 2, "e": 0, "ow": 43.75 },
+      { "nome": "Jacksom Felix", "v": 2, "d": 2, "e": 0, "ow": 43.75 },
+      { "nome": "Gabriel Kawamura", "v": 2, "d": 2, "e": 0, "ow": 37.50 },
+      { "nome": "Francisco Pires", "v": 1, "d": 3, "e": 0, "ow": 53.12 },
+      { "nome": "Luís Soares", "v": 1, "d": 3, "e": 0, "ow": 53.12 },
+      { "nome": "kayo Durães", "v": 0, "d": 4, "e": 0, "ow": 37.50 }
+    ]
   }
 ]
