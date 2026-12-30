@@ -625,5 +625,33 @@
       { "nome": "Luís Soares", "v": 1, "d": 3, "e": 0, "ow": 53.12 },
       { "nome": "kayo Durães", "v": 0, "d": 4, "e": 0, "ow": 37.50 }
     ]
+  },
+  {
+    "data": "2026-12-29",
+    "nome": "Torneio semanal 29.12.26",
+    "jogadores": [
+      { "nome": "Matheus Mendes", "v": 5, "d": 0, "e": 0, "ow": 55.00 },
+      { "nome": "Nickson Flores", "v": 4, "d": 1, "e": 0, "ow": 68.00 },
+      { "nome": "Rodrigo Mendes", "v": 4, "d": 1, "e": 0, "ow": 64.00 },
+      { "nome": "Ian Moura", "v": 4, "d": 1, "e": 0, "ow": 58.00 },
+      { "nome": "Luana M", "v": 3, "d": 2, "e": 0, "ow": 65.00 },
+      { "nome": "Renato Shippuden", "v": 3, "d": 2, "e": 0, "ow": 56.00 },
+      { "nome": "Paulo Assis", "v": 3, "d": 2, "e": 0, "ow": 53.00 },
+      { "nome": "Victor Seixas", "v": 3, "d": 2, "e": 0, "ow": 51.00 },
+      { "nome": "Victor Silva", "v": 3, "d": 2, "e": 0, "ow": 46.00 },
+      { "nome": "Luís Soares", "v": 3, "d": 2, "e": 0, "ow": 46.00 },
+      { "nome": "Gabriel Kawamura", "v": 2, "d": 2, "e": 1, "ow": 48.00 },
+      { "nome": "Bianca Muriel", "v": 2, "d": 2, "e": 1, "ow": 48.00 },
+      { "nome": "Francisco Pires", "v": 2, "d": 3, "e": 0, "ow": 58.00 },
+      { "nome": "Fernando Heleno", "v": 2, "d": 3, "e": 0, "ow": 52.00 },
+      { "nome": "Italo Melucio", "v": 2, "d": 3, "e": 0, "ow": 45.00 },
+      { "nome": "Rafael Ataide", "v": 2, "d": 3, "e": 0, "ow": 45.00 },
+      { "nome": "Lucas Vilela", "v": 2, "d": 3, "e": 0, "ow": 44.00 },
+      { "nome": "Luiz Gustavo Moreira", "v": 2, "d": 3, "e": 0, "ow": 42.00 },
+      { "nome": "Igor M", "v": 1, "d": 4, "e": 0, "ow": 58.00 },
+      { "nome": "Jacksom Felix", "v": 1, "d": 4, "e": 0, "ow": 45.00 },
+      { "nome": "Heitor Amaral", "v": 1, "d": 4, "e": 0, "ow": 38.00 },
+      { "nome": "Bernardo Viana", "v": 0, "d": 5, "e": 0, "ow": 55.00 }
+    ]
   }
 ]
